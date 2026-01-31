@@ -1,9 +1,9 @@
 # Hi, I’m Sinan 🖖
 ## I'm a web developer and UI/UX designer
 
-I’m an Istanbul based front-end developer and designer, working with companies worldwide for over 10 years. I’m experienced in HTML5, JS and CSS3 and modern libraries React, Gatsby and Next.js.
+I’m an Istanbul based developer and designer, working with companies worldwide for over 10 years. I’m experienced in HTML5, JS and CSS3 and modern libraries React, Gatsby and Next.js.
 
-Currently working as design lead & front-end dev on SwayPay, a startup from San Francisco.
+Currently working as director of engineering on Directful, a startup from San Francisco.
 
 ⚛️ &nbsp;I'm also organizing a group for React developers in Istanbul. [Join us on Kommunity](https://kommunity.com/reactjs-istanbul)!
 
