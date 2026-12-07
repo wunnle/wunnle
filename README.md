@@ -9,6 +9,7 @@ I’m also the organizer of [React Istanbul](https://kommunity.com/reactjs-istan
 I’m currently engineering lead at [Colonist](https://colonist.io/).
 
 My recent projects: [kafagoz.com/](https://www.kafagoz.com/)
+
 [Email me](mailto:me@wunnle.com)
 
 
