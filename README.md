@@ -1,15 +1,16 @@
 # Hi, I’m Sinan 🖖
-## I'm a web developer and UI/UX designer
 
-I’m an Istanbul based developer and designer, working with companies worldwide for over 10 years. I’m experienced in HTML5, JS and CSS3 and modern libraries React, Gatsby and Next.js.
+I’m an Istanbul based software engineer, building for the web for over 15 years. I’ve been leading engineering teams for a good part of that. I work across the stack, mostly with TypeScript, React and Next.js on the front end and Node.js on the back.
 
-Currently working as director of engineering on Directful, a startup from San Francisco.
+Lately I’ve been spending most of my time on AI and LLM products.
 
-⚛️ &nbsp;I'm also organizing a group for React developers in Istanbul. [Join us on Kommunity](https://kommunity.com/reactjs-istanbul)!
+I’m also the organizer of [React Istanbul](https://kommunity.com/reactjs-istanbul), a community for React developers in Istanbul.
 
-See my portfolio: [wunnle.dev](https://wunnle.dev/)  
-Check out my blog: [wunnle.com](https://wunnle.com/)  
-📫 &nbsp;Contact me on [twitter](https://twitter.com/wunnle) or send me an [email](mailto:me@wunnle.com?subject=Hi%20from%20GitHub)
+I’m currently engineering lead at [Colonist](https://colonist.io/).
+
+My recent projects: [kafagoz.com/](https://www.kafagoz.com/)
+[Email me](mailto:me@wunnle.com)
+
 
 
 
